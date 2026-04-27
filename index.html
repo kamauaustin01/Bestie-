@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Best Friend | 2 Years</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-hearts" id="hearts-bg"></div>
+
+    <div class="music-controller">
+        <label>🎵 Select Music:</label>
+        <select id="musicSelect">
+            <option value="">Off</option>
+            <option value="AUDIO/Aye_-_Davido__Official_Music_Video_(128k).m4a">Our Song</option>
+        </select>
+        <audio id="mainAudio" loop></audio>
+    </div>
+
+    <header class="hero">
+        <h1 class="fade-in">To My Favorite Human ❤️</h1>
+        <p>Celebrating 2 years of an unbreakable bond.</p>
+    </header>
+
+    <section id="photo-gallery">
+        <h2 class="section-title">Our Captured Memories</h2>
+        <div class="gallery-grid">
+            <div class="photo-item">
+                <img src="IMAGES/1.jpg" alt="Memory 1">
+                <div class="photo-overlay"><span>The Beginning</span></div>
+            </div>
+            <div class="photo-item">
+                <img src="IMAGES/2.jpg" alt="Memory 2">
+                <div class="photo-overlay"><span>Always Laughing</span></div>
+            </div>
+            <div class="photo-item">
+                <img src="IMAGES/10.jpg" alt="Memory 3">
+                <div class="photo-overlay"><span>Forever Friends</span></div>
+            </div>
+            <div class="photo-item">
+                <img src="IMAGES/9.jpg" alt="Memory 4">
+                <div class="photo-overlay"><span>My Safe Place</span></div>
+            </div>
+
+             <div class="photo-item">
+                <img src="IMAGES/3.jpg" alt="Memory 4">
+                <div class="photo-overlay"><span>MY BIG MAMA</span></div>
+            </div>
+
+             <div class="photo-item">
+                <img src="IMAGES/8.jpg" alt="Memory 4">
+                <div class="photo-overlay"><span>My wifie</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="video-momories">
+        <h2 class="section-title">Moments in Motion</h2>
+        <div class="video-slideshow-container">
+            <div class="vidSlide fade">
+                <video width="100%" controls>
+                    <source src="IMAGES/VID-20260220-WA0005.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="vidSlide fade">
+                <video width="100%" controls>
+                    <source src="IMAGES/VID-20260324-WA0003.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="vidSlide fade">
+                <video width="100%" controls>
+                    <source src="IMAGES/VID-20260220-WA0009.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="vidSlide fade">
+                <video width="100%" controls>
+                    <source src="IMAGES/VID-20260301-WA0037.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </section>
+
+    <section id="affirmations">
+        <h2 class="section-title">Words for You</h2>
+        <div class="affirmation-container">
+            <div class="affirmation-card">"You are my sunshine on a rainy day."</div>
+            <div class="affirmation-card">"I am so proud of who you are."</div>
+            <div class="affirmation-card">"Thank you for being my constant."</div>
+        </div>
+    </section>
+
+    <section class="letter-section">
+        <div class="letter-paper">
+            <h2>Dear Bestie,</h2>
+            <p>Two years ago, my life got a whole lot brighter. Thank you for every MAMA, every inside joke, and for being the woman I can always count on.</p>
+            <p>I love you endlessly!</p>
+        </div>
+    </section>
+
+    <div class="final-surprise">
+        <button id="surpriseBtn" class="glow-button">Click if you're smiling</button>
+        <p id="surpriseMsg" class="hidden">You deserve the world and more! ✨</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
